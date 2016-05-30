@@ -1,0 +1,1 @@
+![wien2wannier logo](https://raw.githubusercontent.com/wien2wannier/wien2wannier/master/doc/w2w_pic.png)
